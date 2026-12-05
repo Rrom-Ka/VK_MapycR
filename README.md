@@ -26,8 +26,8 @@
 1. **Клонируйте репозиторий:**
    ```bash
    git clone https://github.com/Rrom-Ka/VK_MapycR.git
-
-2. **Перейдите в папку VK_MapycR/:**
+   
+2. **Перейдите в папку:**
    ```bash
    cd VK_MapycR/
 
