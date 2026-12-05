@@ -26,3 +26,19 @@
 1. **Клонируйте репозиторий:**
    ```bash
    git clone https://github.com/Rrom-Ka/VK_MapycR.git
+
+2. **Перейдите в папку VK_MapycR/:**
+   ```bash
+   cd VK_MapycR/
+
+3. **Установите зависимости**
+   ```bash
+   npm i
+
+4. **Запуск проекта в режиме разработки**
+   ```bash
+   npm run dev
+   
+5. **Финальная сборка**
+   ```bash
+   npm run build
