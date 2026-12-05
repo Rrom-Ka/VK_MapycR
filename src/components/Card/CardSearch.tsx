@@ -1,14 +1,7 @@
 import style from "./Card.module.css";
-import { Moviinterface, MoviType } from "../../api/api";
+import { Moviinterface } from "../../api/api";
 import { Link } from "react-router-dom";
 import { Annotation } from "../Annotation/Annotation";
-
-type CardType = {
-  id: MoviType["id"];
-  title: MoviType["title"];
-  posterUrl: MoviType["posterUrl"];
-  num: number;
-};
 
 interface CardSearchProps {
   data: Moviinterface;
